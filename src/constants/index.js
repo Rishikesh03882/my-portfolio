@@ -93,7 +93,8 @@ export const PROJECTS = [
     image: project5,
     description:
       "An interactive Employee Management System developed using HTML, CSS, and JavaScript that enables users to manage employee records efficiently. The system allows users to add, view, edit, and delete employee details such as Employee name, Emp email, Emp destination, Emp salary, Emp email, Emp Education, Emp Address, Emp Joining Date and contact information. Implemented local (internal) storage to persist employee data within the browser, ensuring records remain available even after page refresh. Designed a responsive, user-friendly interface with dynamic updates for smooth CRUD operations.",
-    technologies: ["HTML", "CSS", "JavaScript", "LocalStorage"]
+    technologies: ["HTML", "CSS", "JavaScript", "LocalStorage"],
+    link:"https://crud-operation-eosin-one.vercel.app"
   },
   {
     title: "Ice-Cream Website",
